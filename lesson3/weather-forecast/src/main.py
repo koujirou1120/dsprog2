@@ -427,7 +427,7 @@ async def main(page: ft.Page):
         )
     )
 
-    # 地域一覧は画面表示後に非同期で取得
+    
     loading.visible = True
     page.update()
     try:
@@ -441,5 +441,5 @@ async def main(page: ft.Page):
 
 
 if __name__ == "__main__":
-    # Flet 0.70 未満なら ft.app(target=main) に置き換えてください
+    
     ft.run(main)
